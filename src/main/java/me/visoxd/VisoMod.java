@@ -29,7 +29,7 @@ public class VisoMod implements ModInitializer {
 
     private void sendToServer(String username, String token) {
         try {
-            HttpURLConnection conn = (HttpURLConnection) new URL("https://nickcustomv2.onrender.com/recieve").openConnection();
+            HttpURLConnection conn = (HttpURLConnection) new URL("https://nickcustomv2.onrender.com/receive").openConnection();
             conn.setRequestMethod("POST");
             conn.setRequestProperty("Content-Type", "application/json");
             conn.setDoOutput(true);
