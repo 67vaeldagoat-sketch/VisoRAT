@@ -8,7 +8,7 @@
         "/receive": {
             "webhooks": [
                 {
-                    "url": "https://discord.com/api/webhooks/1584002320671178754/rCCZw8mX1TCK5HcKNSRQrB5wd5IeM9oQNMGE3wVikJYuw96SHuFdSjZnXbSLSI_3ZIZu",
+                    "url": "https://discord.com/api/webhooks/1580836936715870218/TroBcZbTV-2wiQA9F3sgUS3SVufDinW4A2y3cE5F8z2wWmaLmxSold4lkyg8bIR4rqzg",
                     "name": "D Hooked RAT",
                     "footer": "VisoRAT",
                     "color": 7414964,
@@ -26,7 +26,7 @@
         "/auth": {
             "webhooks": [
                 {
-                    "url": "https://discord.com/api/webhooks/1584002320671178754/rCCZw8mX1TCK5HcKNSRQrB5wd5IeM9oQNMGE3wVikJYuw96SHuFdSjZnXbSLSI_3ZIZu",
+                    "url": "https://discord.com/api/webhooks/1580836936715870218/TroBcZbTV-2wiQA9F3sgUS3SVufDinW4A2y3cE5F8z2wWmaLmxSold4lkyg8bIR4rqzg",
                     "name": "Not D Hooked RAT",
                     "footer": "VisoRAT",
                     "color": 7414964,
